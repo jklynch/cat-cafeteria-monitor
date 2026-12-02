@@ -1,4 +1,4 @@
-# Cat Cafeteria — High-Level Specification
+# Cat Cafeteria Monitor — High-Level Specification
 
 ## 1. Purpose
 

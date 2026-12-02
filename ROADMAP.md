@@ -1,4 +1,4 @@
-# Cat Cafeteria — Implementation Roadmap
+# Cat Cafeteria Monitor — Implementation Roadmap
 
 This roadmap goes with [SPEC.md](SPEC.md). Each phase has a goal, a task list, and an **exit criterion**. Don't start the next phase until the current one's exit criterion is met. Phases 0–4 are the core system. Phases 5–8 are hardening and the future goals.
 
@@ -11,12 +11,12 @@ This roadmap goes with [SPEC.md](SPEC.md). Each phase has a goal, a task list, a
 - [x] Enable RTSP on the Indoor Cam 2K in the eufy app and note the stream URL format and credentials.
 - [x] Open the stream with `ffplay` or VLC, then from Python (OpenCV or PyAV). Check resolution, frame rate, and how the stream behaves when the camera switches to IR.
 - [x] Leave a script grabbing 1 fps for 24 h. Record how often the stream drops and how long reconnects take.
-- [ ] Hand-pick sample frames: cats at each bowl, day and IR, plus empty scenes.
+- [x] Hand-pick sample frames: cats at each bowl, day and IR, plus empty scenes.
 - [x] Run a pretrained YOLO model on the samples. Check that it detects cats at the bowls in day and IR from overhead. Note any false negatives (for example the black cat in IR).
-- [ ] On empty (cat-free) frames, day and IR, test zone detection. Try the standard YOLO "bowl" class, and YOLO-World with prompts such as "bowl", "pet food bowl", "pitcher", "water pitcher", "jug" and "handle". Start with a low confidence threshold and look at what comes back before tuning anything. Check that both bowls and the pitcher are found with stable boxes, and note false detections. Expect the bowls to be the easy part: the pitcher decides which detector you need.
-- [ ] Measure consistency, not just one-off success: run detection on 20–30 cat-free frames per lighting condition, and check that each object is found in nearly all of them with steady boxes.
+- [x] On empty (cat-free) frames, day and IR, test zone detection. Try the standard YOLO "bowl" class, and YOLO-World with prompts such as "bowl", "pet food bowl", "pitcher", "water pitcher", "jug" and "handle". Start with a low confidence threshold and look at what comes back before tuning anything. Check that both bowls and the pitcher are found with stable boxes, and note false detections. Expect the bowls to be the easy part: the pitcher decides which detector you need.
+- [x] Measure consistency, not just one-off success: run detection on 20–30 cat-free frames per lighting condition, and check that each object is found in nearly all of them with steady boxes.
 - [ ] If YOLO-World can't reliably find the pitcher, test OWLv2's image-guided detection: crop the pitcher from one day frame and one IR frame, use those crops as queries, and repeat the consistency test.
-- [ ] Move a bowl and confirm the detected box follows it.
+- [x] Move a bowl and confirm the detected box follows it.
 - [ ] Crop 15–30 images per cat (day and IR) by hand and compute embeddings with one or two candidate models (DINOv2, CLIP).
 - [ ] Measure how well the embeddings separate the cats with nearest-neighbor accuracy, split by day and IR. Try averaging over several crops from the same visit.
 
