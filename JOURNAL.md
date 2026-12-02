@@ -1,8 +1,34 @@
-# Cat Cafeteria Cam Development Journal
+# Cat Cafeteria Monitor Development Journal
 
 This journal chronicles the work done following the ROADMAP.md.
 
 ---
+
+## Monday November 30, 2026
+
+I chose some raw images with and without cats for embeddings. I used `sxiv`.
+
++ empty IR : 2026-11-27T*928.jpg
+
++ Kobeni:
+  + drinking IR          : 2026-11-27T*8433.jpg - *8498.jpg
+  + drinking COLOR LEFT  : 2026-11-28T*21472.jpg - *21499.jpg
+  + eating   COLOR LEFT  : 2026-11-27T*9695.jpg - *9823.jpg
+  + eating   IR LEFT     : 2026-11-27T*10485.jpg - *10637.jpg1
+  + eating   COLOR RIGHT : 2026-11-28T*3663.jpg - *3815.jpg
++ Zena:
+  + eating IR LEFT       : 2026-11-27T*11231.jpg - *11334.jpg
++ Tephra:
+  + drinking COLOR       : 2026-11-28T*14964.jpg - *15020.jpg
+  + drinking COLOR       : 2026-11-28T*15279.jpg - *15326.jpg
+  + eating   COLOR RIGHT : 2026-11-27T*11697.jpg - *11770.jpg
+
+I got started on image embedding with DINOv2. I did not try CLIP, because
+CLIP is for text-to-image search and image-to-image search "by broad context"
+according to Codex. DINOv2 is for image-to-image search, again according to
+Codex.
+
+
 ## Sunday November 29, 2026
 
 ### Run YOLO26 on the captured frames
