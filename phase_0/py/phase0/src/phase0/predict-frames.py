@@ -1,16 +1,12 @@
 import itertools
 from pathlib import Path
-from pprint import pprint
 from uuid import uuid7
 
 import numpy as np
-
 import pyarrow as pa
 import pyarrow.dataset as ds
 import pyarrow.parquet as pq
-
 from ultralytics import YOLO
-
 
 raw_frames_dir = Path("/run/media/jlynch/extradrive1/cat-cam/raw-frames")
 

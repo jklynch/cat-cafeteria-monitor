@@ -1,0 +1,20 @@
+[project]
+name = "phase0"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Joshua Lynch", email = "joshua.kevin.lynch@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "pyarrow>=26.0.1",
+    "ultralytics>=8.4.226",
+]
+
+[project.scripts]
+phase0 = "phase0:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
